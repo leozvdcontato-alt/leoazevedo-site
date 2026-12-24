@@ -12,62 +12,73 @@
 <meta property="og:image" content="https://leoazevedo.design/images/og-image.jpg">
 <meta property="og:url" content="https://leoazevedo.design/saude/">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0c1110">
+<meta name="theme-color" content="#0d234b">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}
 html{scroll-padding-top:28px}
-body{background:#f8f6f0;color:#17231e;font:17px/1.6 "DM Sans",Arial,sans-serif}
+body{background:#ffffff;color:#102449;font:17px/1.6 "DM Sans",Arial,sans-serif}
 a{color:inherit;text-decoration:none}
-a:focus-visible,summary:focus-visible{outline:3px solid #db865e;outline-offset:5px}
+a:focus-visible,summary:focus-visible{outline:3px solid #538cff;outline-offset:5px}
 .wrap{width:min(1160px,90%);margin:auto}
-.dark{background:#0c1110;color:#f8f6f0}
+.dark{background:#0d234b;color:#ffffff}
 header,footer .wrap,.actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 header,footer .wrap{justify-content:space-between;padding:25px 0;font-size:14px}
-header{border-bottom:1px solid #ffffff24}
-header img{display:block;height:22px;max-width:40vw;object-fit:contain;filter:brightness(0) invert(1)}
-header a:last-child,.link{font-weight:600;border-bottom:1px solid #bd7658;padding-bottom:3px}
-.hero,.split{display:grid;grid-template-columns:1.07fr 1fr;gap:6%;align-items:center;padding:clamp(56px,7vw,106px) 0}
-.hero{background:radial-gradient(ellipse at 75% 50%,#203128,transparent 57%)}
-.label{font:bold 12px/1.5 Manrope,Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#944529;margin-bottom:21px}
-.dark .label{color:#e3916e}
+
+.opening{background:linear-gradient(115deg,#fff 25%,#ecf4ff)}
+header{border-bottom:1px solid #dbe6f6}
+.icon{flex:none;vertical-align:middle}
+.link,header a:last-child{display:inline-flex;align-items:center;gap:7px;color:#164bb0}
+summary .icon{transition:transform .2s;color:#2059dc}
+details[open] summary .icon{transform:rotate(180deg)}
+article>.icon{color:#2059dc;margin-bottom:24px}
+article:last-child{background:#f1f6ff;border-color:#91b6ff}
+article .price{color:#234366}
+.price strong{color:#102854;white-space:nowrap}
+@media(min-width:921px) and (max-width:1120px){.price strong{display:block}article .btn{font-size:14px}}
+
+header img{display:block;height:22px;max-width:40vw;object-fit:contain;filter:brightness(0)}
+header a:last-child,.link{font-weight:600;border-bottom:1px solid #82a7f3;padding-bottom:3px}
+.hero,.split{display:grid;grid-template-columns:minmax(0,1.07fr) minmax(0,1fr);gap:6%;align-items:center;padding:clamp(56px,7vw,106px) 0}
+.hero{position:relative}
+.label{font:bold 12px/1.5 Manrope,Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#1e53c6;margin-bottom:21px}
+.dark .label{color:#a9ccff}
 h1,h2,h3{font-family:Manrope,Arial,sans-serif;line-height:1.1;letter-spacing:-.052em;font-weight:600;text-wrap:balance}
 h1{font-size:clamp(42px,4.95vw,70px)}
-em{font:italic 1.08em/1 Georgia,serif;color:#e49774;letter-spacing:-.045em}
+em{font:italic 1.08em/1 Georgia,serif;color:#2059dc;letter-spacing:-.045em}
 h2{font-size:clamp(34px,3.6vw,51px);max-width:710px}
 h3{font-size:26px}
-p{color:#505950}
-.dark p{color:#c4c8bf}
+p{color:#455976}
+.dark p{color:#d5e4ff}
 .copy p{margin:23px 0 31px;max-width:490px;font-size:18px}
 .actions{font-size:15px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:18px;font-size:15px;font-weight:700;line-height:1.35;padding:17px 23px;border-radius:9px;background:#ab4e2c;color:white}
-.btn::after,header a:last-child::after{content:"↗";margin-left:5px;font-size:1.15em}
-.btn:hover{background:#913f21}
-.link:hover,header a:hover,footer a:hover{color:#eb9b75}
-figure svg{width:100%;display:block;border-radius:16px}
-figcaption{color:#b2b9b1;font-size:12px;margin-top:10px;text-align:right}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:15px;font-weight:700;line-height:1.35;padding:17px 23px;border-radius:9px;background:#2059dc;color:white}
+
+.btn:hover{background:#1541a8}
+.link:hover,header a:hover,footer a:hover{color:#4978dd}
+figure>svg{width:100%;display:block;border-radius:16px}
+figcaption{color:#516885;font-size:12px;margin-top:10px;text-align:right}
 #projetos{padding:80px 0}
-.options{margin:50px 0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-article{display:flex;flex-direction:column;border-top:1px solid #a8a99f;padding:24px 0}
+.options{margin:50px 0 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+article{display:flex;flex-direction:column;border:1px solid #d4e0f1;border-radius:18px;padding:clamp(18px,2vw,30px)}
 article p{font-size:16px;margin:16px 0}
 article .price{margin-top:auto;padding:15px 0 20px;font-size:14px}
 .price strong{font:600 28px Manrope,Arial,sans-serif;letter-spacing:-.05em}
-article .btn{background:#192c23}
-article .btn:hover,article:last-child .btn{background:#a44b2c}
-article:last-child .btn:hover{background:#833c22}
-small{color:#60675e;font-size:14px}
-.about{background:#ecebe3}
+article .btn{background:#eaf1ff;color:#144cb9;padding-inline:12px}
+article .btn:hover,article:last-child .btn{background:#2059dc;color:white}
+article:last-child .btn:hover{background:#143fa6}
+small{color:#516885;font-size:14px}
+.about{background:#f2f7ff}
 .split{grid-template-columns:.78fr 1.2fr;gap:9%}
 .split img{width:100%;height:clamp(360px,32vw,445px);object-fit:cover;object-position:center 32%;border-radius:12px}
-details{padding:15px 0;border-top:1px solid #b7b9ae}
+details{padding:15px 0;border-top:1px solid #cddcf1}
 summary{cursor:pointer;font-weight:600;display:flex;justify-content:space-between;gap:18px}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+"}
-details[open] summary:after{content:"−"}
+
 details p{font-size:16px;padding-top:10px}
 .end{padding:80px 0;text-align:center}
 .end h2,.end p{margin-inline:auto}
-footer .wrap{border-top:1px solid #ffffff2e;color:#c5c9c3}
+footer .wrap{border-top:1px solid #ffffff2e;color:#c6d9f8}
 @media(max-width:920px){
 .hero,.split{grid-template-columns:1fr;gap:38px}
 .hero,.split,#projetos,.end{max-width:620px;padding:48px 0}
@@ -90,21 +101,38 @@ footer .wrap{gap:12px}
 </style>
 </head>
 <body>
-<main><div class="dark">
-<header class="wrap"><a href="/"><img src="/images/logo-leoazevedo.png" alt="Leo Azevedo"></a><a href="#contato" data-id="topo">Falar com o Leo</a></header>
+<!-- Lucide icons v0.468.0
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+-->
+<main><div class="opening">
+<header class="wrap"><a href="/"><img src="/images/logo-leoazevedo.png" alt="Leo Azevedo"></a><a href="#contato" data-id="topo">Falar com o Leo<svg class="icon" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></header>
 
 <section class="wrap hero">
 <div class="copy">
 <div class="label">Design para profissionais da saúde</div>
 <h1>O que seu paciente vê <em>antes da consulta?</em></h1>
 <p>Crio identidades visuais e sites para que quem chega por indicação ou pelo Google entenda sua especialidade, conheça seu jeito de atender e saiba como agendar.</p>
-<div class="actions"><a class="btn" href="#contato" data-id="inicio">Conversar pelo WhatsApp</a><a class="link" href="#projetos">Ver serviços e valores ↓</a></div>
+<div class="actions"><a class="btn" href="#contato" data-id="inicio"><svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Conversar pelo WhatsApp</a><a class="link" href="#projetos">Ver serviços e valores<svg class="icon" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a></div>
 </div>
 <figure>
 <svg viewBox="0 0 600 565" role="img" aria-label="Estudo fictício para o consultório Lume. O símbolo de folhas aparece no cartão e no site para celular.">
 <defs>
-<linearGradient id="stone" x2=".9" y2="1"><stop stop-color="#efe2cb"/><stop offset="1" stop-color="#aa937d"/></linearGradient>
-<linearGradient id="paper" x2="1" y2=".4"><stop stop-color="#30473c"/><stop offset="1" stop-color="#152c24"/></linearGradient>
+<linearGradient id="stone" x2=".9" y2="1"><stop stop-color="#f0f7ff"/><stop offset="1" stop-color="#839fca"/></linearGradient>
+<linearGradient id="paper" x2="1" y2=".4"><stop stop-color="#224d9a"/><stop offset="1" stop-color="#092458"/></linearGradient>
 <filter id="shadow" x="-50%" y="-50%" width="200%" height="230%"><feDropShadow dx="5" dy="14" stdDeviation="12" flood-opacity=".35"/></filter>
 <filter id="noise"><feTurbulence baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter>
 <filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
@@ -113,26 +141,26 @@ footer .wrap{gap:12px}
 <path d="M0 0v22"/></g>
 </defs>
 <path fill="url(#stone)" d="M0 0h600v565H0z"/>
-<path d="M-30 100L390 -40H520L-30 180ZM-40 215L610 -30V55L-40 310ZM-20 500L640 210V620H-20Z" fill="#4c3826" opacity=".21" filter="url(#blur)"/>
+<path d="M-30 100L390 -40H520L-30 180ZM-40 215L610 -30V55L-40 310ZM-20 500L640 210V620H-20Z" fill="#294369" opacity=".21" filter="url(#blur)"/>
 <g transform="translate(-40 265) rotate(-13)" filter="url(#shadow)">
-<rect width="380" height="231" rx="3" fill="#10221b"/>
+<rect width="380" height="231" rx="3" fill="#091d44"/>
 <rect width="380" height="223" rx="3" fill="url(#paper)"/>
-<use href="#mark" transform="translate(191 93) scale(.8)" color="#e0b282"/>
-<g text-anchor="middle" fill="#f7e8cd"><text x="190" y="157" font-family="Georgia,serif" font-size="57">lume</text><text x="192" y="184" font-size="10" letter-spacing="4">PSICOLOGIA</text></g>
+<use href="#mark" transform="translate(191 93) scale(.8)" color="#a2c8ff"/>
+<g text-anchor="middle" fill="#ffffff"><text x="190" y="157" font-family="Georgia,serif" font-size="57">lume</text><text x="192" y="184" font-size="10" letter-spacing="4">PSICOLOGIA</text></g>
 </g>
 <path filter="url(#noise)" opacity=".16" d="M0 0h600v565H0z"/>
 <g transform="translate(344 38) rotate(8)" filter="url(#shadow)">
-<rect width="235" height="472" rx="35" stroke="#716b60" stroke-width="3" fill="#121713"/>
-<rect x="8" y="8" width="219" height="456" rx="28" fill="#faf5eb"/>
+<rect width="235" height="472" rx="35" stroke="#7c8eac" stroke-width="3" fill="#101827"/>
+<rect x="8" y="8" width="219" height="456" rx="28" fill="#ffffff"/>
 <rect x="83" y="15" width="69" height="17" rx="9"/>
-<text x="27" y="67" font-family="Georgia,serif" font-size="25" fill="#243f36">lume</text>
-<path d="M185 53h21m-21 6h21" stroke="#253d35" stroke-width="2"/>
-<rect x="26" y="86" width="183" height="141" rx="85" fill="#e8d5bd"/>
-<use href="#mark" color="#94563b" transform="translate(118 186) scale(1.14)"/>
-<g fill="#243e34" font-family="Georgia,serif" font-size="26"><text x="27" y="272">Um espaço</text><text x="27" y="301" font-style="italic">para falar de si.</text></g>
-<text x="27" y="330" fill="#465649" font-size="12">Psicoterapia para adultos</text><text x="27" y="347" fill="#465649" font-size="12">em Niterói e online.</text>
-<rect x="26" y="372" width="182" height="40" rx="20" fill="#294238"/>
-<text x="117" y="397" text-anchor="middle" font-size="12" fill="white">Agendar uma conversa ↗</text>
+<text x="27" y="67" font-family="Georgia,serif" font-size="25" fill="#123567">lume</text>
+<path d="M185 53h21m-21 6h21" stroke="#173868" stroke-width="2"/>
+<rect x="26" y="86" width="183" height="141" rx="85" fill="#deecff"/>
+<use href="#mark" color="#2b5ead" transform="translate(118 186) scale(1.14)"/>
+<g fill="#123567" font-family="Georgia,serif" font-size="26"><text x="27" y="272">Um espaço</text><text x="27" y="301" font-style="italic">para falar de si.</text></g>
+<text x="27" y="330" fill="#415675" font-size="12">Psicoterapia para adultos</text><text x="27" y="347" fill="#415675" font-size="12">em Niterói e online.</text>
+<rect x="26" y="372" width="182" height="40" rx="20" fill="#1d51bc"/>
+<text x="117" y="397" text-anchor="middle" font-size="12" fill="white">Agendar uma conversa</text>
 <path d="M79 452h77" stroke="#192820" stroke-width="4" stroke-linecap="round"/>
 </g></svg>
 <figcaption>Lume Psicologia · Estudo conceitual de marca e site</figcaption>
@@ -144,21 +172,21 @@ footer .wrap{gap:12px}
 <div class="label">Serviços e valores</div>
 <h2>O que você quer melhorar no seu consultório?</h2>
 <div class="options">
-<article><h3>Identidade visual</h3>
+<article><svg class="icon" aria-hidden="true" width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></svg><h3>Identidade visual</h3>
 <p>Para quem quer que o paciente reconheça a mesma marca no Instagram, no cartão e nos materiais de atendimento.</p>
 <p>Crio seu logotipo e suas variações, defino cores e tipografia e entrego um guia de uso, cartão digital e três modelos para redes sociais.</p>
 <div class="price"><strong>R$ 1.490</strong> · 15 dias úteis</div>
-<a class="btn" data-id="marca" data-topic="uma identidade visual" href="#contato">Quero criar minha marca</a></article>
-<article><h3>Site profissional</h3>
+<a class="btn" data-id="marca" data-topic="uma identidade visual" href="#contato">Quero criar minha marca<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></article>
+<article><svg class="icon" aria-hidden="true" width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg><h3>Site profissional</h3>
 <p>Para quem já tem uma marca e precisa reunir informações que hoje ficam espalhadas entre posts e mensagens.</p>
 <p>Organizo os textos e desenvolvo um site de uma página com serviços, dúvidas frequentes, contato pelo WhatsApp, métricas e configuração básica para buscas.</p>
 <div class="price"><strong>R$ 1.790</strong> · 15 dias úteis</div>
-<a class="btn" data-id="site" data-topic="um site profissional" href="#contato">Quero criar meu site</a></article>
-<article><h3>Marca e site</h3>
+<a class="btn" data-id="site" data-topic="um site profissional" href="#contato">Quero criar meu site<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></article>
+<article><svg class="icon" aria-hidden="true" width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg><h3>Marca e site</h3>
 <p>Para quem está abrindo o consultório ou mudou o foco da prática e quer rever como se apresenta aos pacientes.</p>
 <p>Começamos pelo posicionamento e pela linguagem da marca. A partir daí, crio a identidade visual e o site descritos aqui e oriento a organização do Instagram.</p>
 <div class="price"><strong>R$ 3.490</strong> · 30 dias úteis</div>
-<a class="btn" data-id="completo" data-topic="um projeto de marca e site" href="#contato">Quero o projeto completo</a></article>
+<a class="btn" data-id="completo" data-topic="um projeto de marca e site" href="#contato">Quero o projeto completo<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></article>
 </div>
 <small>Os prazos são estimados e dependem do envio dos materiais e das aprovações. Domínio e eventuais custos de hospedagem são cobrados à parte.</small>
 </section>
@@ -168,15 +196,15 @@ footer .wrap{gap:12px}
 <div class="copy"><div class="label">Quem cuida do seu projeto</div>
 <h2>Oi, eu sou o Leo.</h2>
 <p>Sou designer e desenvolvedor. Você fala comigo desde a primeira conversa até a entrega. Começo entendendo quem você atende e quais dúvidas seus pacientes costumam trazer antes de marcar a primeira consulta.</p>
-<details><summary>Já tenho um logotipo. Posso mantê-lo?</summary><p>Sim. Se a identidade atual funciona para você, posso usá-la como base para criar o site. Na primeira conversa, me mostre os materiais que já usa.</p></details>
-<details><summary>Preciso escrever os textos do site?</summary><p>Você me conta como atende, quais serviços oferece e o que precisa explicar. Eu organizo o conteúdo e você revisa as informações antes da publicação.</p></details>
-<details><summary>Como funciona a aprovação?</summary><p>Primeiro alinhamos o escopo e o cronograma na proposta. Apresento a direção visual para sua avaliação antes de finalizar os materiais. No site, você confere a página antes de ela entrar no ar.</p></details>
+<details><summary>Já tenho um logotipo. Posso mantê-lo?<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Sim. Se a identidade atual funciona para você, posso usá-la como base para criar o site. Na primeira conversa, me mostre os materiais que já usa.</p></details>
+<details><summary>Preciso escrever os textos do site?<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Você me conta como atende, quais serviços oferece e o que precisa explicar. Eu organizo o conteúdo e você revisa as informações antes da publicação.</p></details>
+<details><summary>Como funciona a aprovação?<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Primeiro alinhamos o escopo e o cronograma na proposta. Apresento a direção visual para sua avaliação antes de finalizar os materiais. No site, você confere a página antes de ela entrar no ar.</p></details>
 </div></div>
 </section>
 <section class="dark" id="contato"><div class="wrap copy end">
 <h2>Por onde você quer começar?</h2>
 <p>Me mande seu perfil ou site e conte o que gostaria de mudar. Posso te ajudar a escolher o primeiro passo.</p>
-<a class="btn" data-id="final" href="https://wa.me/5538991247129">Falar com o Leo no WhatsApp</a>
+<a class="btn" data-id="final" href="https://wa.me/5538991247129"><svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Falar com o Leo no WhatsApp</a>
 </div></section>
 </main>
 <footer class="dark"><div class="wrap"><a href="/">Leo Azevedo</a><a href="/privacidade/">Política de privacidade</a></div></footer>
