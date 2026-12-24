@@ -98,6 +98,46 @@ h1{font-size:clamp(36px,10.5vw,51px)}
 footer .wrap{gap:12px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.hero{padding:clamp(36px,5vw,78px) 0;grid-template-columns:1.18fr 1fr}
+.hero img{display:block;width:100%;aspect-ratio:1/1.08;object-fit:cover;object-position:50% 45%;border-radius:22px}
+h1{font-size:clamp(40px,4.25vw,63px)}
+.hero .copy p{max-width:530px}
+.needs,.faq{padding:76px 0}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin-top:38px}
+.paths a{display:flex;flex-direction:column;align-items:flex-start;border-top:2px solid #a6c3ff;padding-top:22px}
+.paths a:hover{border-color:#2059dc}
+.paths h3{font-size:23px;line-height:1.24;letter-spacing:-.035em}
+.paths p{margin:14px 0 20px;font-size:16px}
+.paths .link{margin-top:auto;font-size:15px}
+.case,.faq{display:grid;grid-template-columns: .85fr 1.15fr;align-items:center;gap:7%}
+.case{padding:54px 0;border-block:1px solid #dbe6f6}
+.case>a{display:grid;place-items:center;min-height:245px;background:linear-gradient(145deg,#173467,#091b3d);border-radius:16px}
+.case img{width:70%}
+.case p,.about p{margin:16px 0 22px}
+.case .link{font-size:15px}
+.case svg{transform:rotate(-135deg)}
+.split{padding:62px 0;gap:6%;grid-template-columns:1fr 1.15fr}
+.split .label{margin-bottom:16px}
+.faq{align-items:start}
+article p{margin:14px 0}
+article p+p{margin-top:0}
+article:target{outline:2px solid #2059dc}
+@media(max-width:920px){
+.hero,.split,.paths,.case,.faq{grid-template-columns:1fr;gap:28px}
+.needs,.case,.faq,.split{max-width:620px;padding:44px 0}
+.hero img{aspect-ratio:1.28;object-position:50% 36%}
+.case>a{min-height:180px}
+.paths{margin-top:28px}
+.paths a{padding-top:16px}
+.paths p{margin:10px 0}
+}
+@media(max-width:520px){
+.hero{padding:34px 0}
+h1{font-size:clamp(33px,9vw,46px)}
+.hero .label{margin-bottom:14px;letter-spacing:.11em}
+.hero img{aspect-ratio:1.04}
+.options{gap:18px}
+}
 </style>
 </head>
 <body>
@@ -119,90 +159,60 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 -->
 <main><div class="opening">
-<header class="wrap"><a href="/"><img src="/images/logo-leoazevedo.png" alt="Leo Azevedo"></a><a href="#contato" data-id="topo">Falar com o Leo<svg class="icon" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></header>
+<header class="wrap"><a href="/"><img src="/images/logo-leoazevedo.png" alt="Leo Azevedo"></a><a href="https://wa.me/5538991247129" data-id="topo">Falar com o Leo<svg class="icon" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></header>
 
 <section class="wrap hero">
 <div class="copy">
 <div class="label">Design para profissionais da saúde</div>
-<h1>O que seu paciente vê <em>antes da consulta?</em></h1>
-<p>Crio identidades visuais e sites para que quem chega por indicação ou pelo Google entenda sua especialidade, conheça seu jeito de atender e saiba como agendar.</p>
-<div class="actions"><a class="btn" href="#contato" data-id="inicio"><svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Conversar pelo WhatsApp</a><a class="link" href="#projetos">Ver serviços e valores<svg class="icon" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a></div>
+<h1>Indicaram você. <em>O que o paciente encontra ao buscar seu nome?</em></h1>
+<p>Se ele precisa vasculhar seus posts pra saber se você atende o caso dele, a indicação pode parar ali. Crio identidades visuais e sites para apresentar sua especialidade e facilitar o agendamento.</p>
+<div class="actions"><a class="btn" href="https://wa.me/5538991247129" data-id="inicio"><svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Conversar pelo WhatsApp</a><a class="link" href="#projetos">Ver serviços e valores<svg class="icon" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a></div>
 </div>
-<figure>
-<svg viewBox="0 0 600 565" role="img" aria-label="Estudo fictício para o consultório Lume. O símbolo de folhas aparece no cartão e no site para celular.">
-<defs>
-<linearGradient id="stone" x2=".9" y2="1"><stop stop-color="#f0f7ff"/><stop offset="1" stop-color="#839fca"/></linearGradient>
-<linearGradient id="paper" x2="1" y2=".4"><stop stop-color="#224d9a"/><stop offset="1" stop-color="#092458"/></linearGradient>
-<filter id="shadow" x="-50%" y="-50%" width="200%" height="230%"><feDropShadow dx="5" dy="14" stdDeviation="12" flood-opacity=".35"/></filter>
-<filter id="noise"><feTurbulence baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter>
-<filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
-<g id="mark" fill="none" stroke="currentColor" stroke-width="2.6">
-<ellipse rx="15" ry="35" cy="-35" transform="rotate(-80)"/><ellipse rx="15" ry="35" cy="-35" transform="rotate(-60)"/><ellipse rx="15" ry="35" cy="-35" transform="rotate(-40)"/><ellipse rx="15" ry="35" cy="-35" transform="rotate(-20)"/><ellipse rx="15" ry="35" cy="-35" transform="rotate(0)"/><ellipse rx="15" ry="35" cy="-35" transform="rotate(20)"/><ellipse rx="15" ry="35" cy="-35" transform="rotate(40)"/><ellipse rx="15" ry="35" cy="-35" transform="rotate(60)"/><ellipse rx="15" ry="35" cy="-35" transform="rotate(80)"/>
-<path d="M0 0v22"/></g>
-</defs>
-<path fill="url(#stone)" d="M0 0h600v565H0z"/>
-<path d="M-30 100L390 -40H520L-30 180ZM-40 215L610 -30V55L-40 310ZM-20 500L640 210V620H-20Z" fill="#294369" opacity=".21" filter="url(#blur)"/>
-<g transform="translate(-40 265) rotate(-13)" filter="url(#shadow)">
-<rect width="380" height="231" rx="3" fill="#091d44"/>
-<rect width="380" height="223" rx="3" fill="url(#paper)"/>
-<use href="#mark" transform="translate(191 93) scale(.8)" color="#a2c8ff"/>
-<g text-anchor="middle" fill="#ffffff"><text x="190" y="157" font-family="Georgia,serif" font-size="57">lume</text><text x="192" y="184" font-size="10" letter-spacing="4">PSICOLOGIA</text></g>
-</g>
-<path filter="url(#noise)" opacity=".16" d="M0 0h600v565H0z"/>
-<g transform="translate(344 38) rotate(8)" filter="url(#shadow)">
-<rect width="235" height="472" rx="35" stroke="#7c8eac" stroke-width="3" fill="#101827"/>
-<rect x="8" y="8" width="219" height="456" rx="28" fill="#ffffff"/>
-<rect x="83" y="15" width="69" height="17" rx="9"/>
-<text x="27" y="67" font-family="Georgia,serif" font-size="25" fill="#123567">lume</text>
-<path d="M185 53h21m-21 6h21" stroke="#173868" stroke-width="2"/>
-<rect x="26" y="86" width="183" height="141" rx="85" fill="#deecff"/>
-<use href="#mark" color="#2b5ead" transform="translate(118 186) scale(1.14)"/>
-<g fill="#123567" font-family="Georgia,serif" font-size="26"><text x="27" y="272">Um espaço</text><text x="27" y="301" font-style="italic">para falar de si.</text></g>
-<text x="27" y="330" fill="#415675" font-size="12">Psicoterapia para adultos</text><text x="27" y="347" fill="#415675" font-size="12">em Niterói e online.</text>
-<rect x="26" y="372" width="182" height="40" rx="20" fill="#1d51bc"/>
-<text x="117" y="397" text-anchor="middle" font-size="12" fill="white">Agendar uma conversa</text>
-<path d="M79 452h77" stroke="#192820" stroke-width="4" stroke-linecap="round"/>
-</g></svg>
-<figcaption>Lume Psicologia · Estudo conceitual de marca e site</figcaption>
-</figure>
+<img src="/saude/leo.webp" alt="Leo Azevedo trabalhando no MacBook" fetchpriority="high">
+</section></div>
+<section class="wrap needs">
+<div class="label">No dia a dia do consultório</div>
+<h2>Isso acontece com você?</h2>
+<div class="paths"><a href="#marca"><h3>Sua marca ainda é a do início da carreira?</h3><p>Você se especializou e mudou o foco das consultas. Sua identidade visual pode acompanhar essa mudança, do perfil ao material que o paciente leva pra casa.</p><span class="link">Ver identidade visual<svg class="icon" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></span></a>
+<a href="#site"><h3>Você responde às mesmas perguntas todo dia?</h3><p>“Atende online?” “Onde fica o consultório?” Um site reúne essas respostas e deixa o agendamento a um clique.</p><span class="link">Ver site profissional<svg class="icon" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></span></a>
+<a href="#completo"><h3>Ainda pedem serviços que você deixou de oferecer?</h3><p>Se o perfil diz uma coisa e o site diz outra, vale rever os dois juntos e destacar quem você atende hoje.</p><span class="link">Ver marca e site<svg class="icon" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></span></a></div>
 </section>
-
-</div>
+<section class="wrap case">
+<a href="https://www.behance.net/gallery/175103223/Identidade-Visual-Psicologa-Sara-Costa" target="_blank" rel="noopener noreferrer" aria-label="Ver identidade visual de Sara Costa no Behance"><img src="/images/sara.svg" alt="Sara Costa Psicóloga"></a>
+<div><div class="label">Projeto de identidade visual</div><h2>Sara Costa, psicóloga</h2>
+<p>Para a Sara, o desafio era transmitir acolhimento sem perder a seriedade do trabalho clínico. No portfólio, mostro como o símbolo, as cores e a tipografia funcionam juntos.</p>
+<a class="link" href="https://www.behance.net/gallery/175103223/Identidade-Visual-Psicologa-Sara-Costa" target="_blank" rel="noopener noreferrer">Ver projeto no Behance<svg class="icon" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a></div></section>
 <section class="wrap" id="projetos">
 <div class="label">Serviços e valores</div>
-<h2>O que você quer melhorar no seu consultório?</h2>
+<h2>Escolha por onde começar</h2>
 <div class="options">
-<article><svg class="icon" aria-hidden="true" width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></svg><h3>Identidade visual</h3>
+<article id="marca"><svg class="icon" aria-hidden="true" width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></svg><h3>Identidade visual</h3>
 <p>Para quem quer que o paciente reconheça a mesma marca no Instagram, no cartão e nos materiais de atendimento.</p>
 <p>Crio seu logotipo e suas variações, defino cores e tipografia e entrego um guia de uso, cartão digital e três modelos para redes sociais.</p>
 <div class="price"><strong>R$ 1.490</strong> · 15 dias úteis</div>
-<a class="btn" data-id="marca" data-topic="uma identidade visual" href="#contato">Quero criar minha marca<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></article>
-<article><svg class="icon" aria-hidden="true" width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg><h3>Site profissional</h3>
+<a class="btn" data-id="marca" data-topic="uma identidade visual" href="https://wa.me/5538991247129">Quero criar minha marca<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></article>
+<article id="site"><svg class="icon" aria-hidden="true" width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg><h3>Site profissional</h3>
 <p>Para quem já tem uma marca e precisa reunir informações que hoje ficam espalhadas entre posts e mensagens.</p>
 <p>Organizo os textos e desenvolvo um site de uma página com serviços, dúvidas frequentes, contato pelo WhatsApp, métricas e configuração básica para buscas.</p>
 <div class="price"><strong>R$ 1.790</strong> · 15 dias úteis</div>
-<a class="btn" data-id="site" data-topic="um site profissional" href="#contato">Quero criar meu site<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></article>
-<article><svg class="icon" aria-hidden="true" width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg><h3>Marca e site</h3>
+<a class="btn" data-id="site" data-topic="um site profissional" href="https://wa.me/5538991247129">Quero criar meu site<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></article>
+<article id="completo"><svg class="icon" aria-hidden="true" width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg><h3>Marca e site</h3>
 <p>Para quem está abrindo o consultório ou mudou o foco da prática e quer rever como se apresenta aos pacientes.</p>
-<p>Começamos pelo posicionamento e pela linguagem da marca. A partir daí, crio a identidade visual e o site descritos aqui e oriento a organização do Instagram.</p>
+<p>Além da identidade e do site, definimos seu posicionamento, como falar com seu público e como organizar o Instagram para apresentar seus serviços.</p>
 <div class="price"><strong>R$ 3.490</strong> · 30 dias úteis</div>
-<a class="btn" data-id="completo" data-topic="um projeto de marca e site" href="#contato">Quero o projeto completo<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></article>
+<a class="btn" data-id="completo" data-topic="um projeto de marca e site" href="https://wa.me/5538991247129">Quero o projeto completo<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></article>
 </div>
 <small>Os prazos são estimados e dependem do envio dos materiais e das aprovações. Domínio e eventuais custos de hospedagem são cobrados à parte.</small>
 </section>
-<section class="about">
-<div class="wrap split">
-<img src="/images/perfil.jpg" alt="Leo Azevedo" loading="lazy">
-<div class="copy"><div class="label">Quem cuida do seu projeto</div>
-<h2>Oi, eu sou o Leo.</h2>
-<p>Sou designer e desenvolvedor. Você fala comigo desde a primeira conversa até a entrega. Começo entendendo quem você atende e quais dúvidas seus pacientes costumam trazer antes de marcar a primeira consulta.</p>
-<details><summary>Já tenho um logotipo. Posso mantê-lo?<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Sim. Se a identidade atual funciona para você, posso usá-la como base para criar o site. Na primeira conversa, me mostre os materiais que já usa.</p></details>
+<section class="about"><div class="wrap split">
+<div><div class="label">Quem cuida do seu projeto</div><h2>Oi, eu sou o Leo Azevedo.</h2><p>Sou designer e desenvolvedor. Trabalho com comunicação na área da saúde e também curso Nutrição.</p></div>
+<div><p>Na primeira conversa, gosto de perguntar o que você sempre precisa explicar antes de uma consulta. Às vezes, uma dúvida que aparece todo dia no seu WhatsApp é justamente o que precisa ficar claro na primeira tela do site.</p><p>Você fala direto comigo, da escolha do projeto à revisão final.</p><a class="btn" href="https://wa.me/5538991247129" data-id="sobre"><svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Conversar pelo WhatsApp</a></div>
+</div></section>
+<section class="wrap faq"><h2>Antes de começar</h2><div><details><summary>Já tenho um logotipo. Posso mantê-lo?<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Sim. Se a identidade atual funciona para você, posso usá-la como base para criar o site. Na primeira conversa, me mostre os materiais que já usa.</p></details>
 <details><summary>Preciso escrever os textos do site?<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Você me conta como atende, quais serviços oferece e o que precisa explicar. Eu organizo o conteúdo e você revisa as informações antes da publicação.</p></details>
-<details><summary>Como funciona a aprovação?<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Primeiro alinhamos o escopo e o cronograma na proposta. Apresento a direção visual para sua avaliação antes de finalizar os materiais. No site, você confere a página antes de ela entrar no ar.</p></details>
-</div></div>
-</section>
+<details><summary>Como funciona a aprovação?<svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>Primeiro alinhamos o escopo e o cronograma na proposta. Apresento a direção visual para sua avaliação antes de finalizar os materiais. No site, você confere a página antes de ela entrar no ar.</p></details></div></section>
 <section class="dark" id="contato"><div class="wrap copy end">
-<h2>Por onde você quer começar?</h2>
+<h2>Ainda em dúvida sobre o que priorizar?</h2>
 <p>Me mande seu perfil ou site e conte o que gostaria de mudar. Posso te ajudar a escolher o primeiro passo.</p>
 <a class="btn" data-id="final" href="https://wa.me/5538991247129"><svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Falar com o Leo no WhatsApp</a>
 </div></section>
