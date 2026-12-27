@@ -9,7 +9,7 @@
 <link rel="icon" href="/images/simbolo-leoazevedo.png?v=2">
 <meta property="og:title" content="Marca e site para consultórios particulares | Leo Azevedo">
 <meta property="og:description" content="Mostre o que mudou na sua prática e ajude quem chega por indicação a entender seu atendimento particular.">
-<meta property="og:image" content="https://www.leoazevedo.design/saude/orvella.webp">
+<meta property="og:image" content="https://www.leoazevedo.design/saude/leo-azevedo.webp">
 <meta property="og:url" content="https://leoazevedo.design/saude/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0d234b">
@@ -56,8 +56,8 @@ p{color:#455976}
 
 .btn:hover{background:#1541a8}
 .link:hover,header a:hover,footer a:hover{color:#4978dd}
-figure>svg{width:100%;display:block;border-radius:16px}
-figcaption{color:#516885;font-size:12px;margin-top:10px;text-align:right}
+
+
 #projetos{padding:80px 0}
 .options{margin:50px 0 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 article{display:flex;flex-direction:column;border:1px solid #d4e0f1;border-radius:18px;padding:clamp(18px,2vw,30px)}
@@ -82,7 +82,7 @@ footer .wrap{border-top:1px solid #ffffff2e;color:#c6d9f8}
 @media(max-width:920px){
 .hero,.split{grid-template-columns:1fr;gap:38px}
 .hero,.split,#projetos,.end{max-width:620px;padding:48px 0}
-figure{width:100%;max-width:500px;margin:auto}
+
 .options{grid-template-columns:1fr;gap:8px;margin-top:32px}
 article .price{padding-top:0}
 .split img{height:340px}
@@ -99,7 +99,7 @@ footer .wrap{gap:12px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 .hero{padding:clamp(36px,5vw,78px) 0;grid-template-columns:1.18fr 1fr}
-.hero img{display:block;width:100%;aspect-ratio:1/1.08;object-fit:cover;object-position:50% 45%;border-radius:22px}
+
 h1{font-size:clamp(40px,4.25vw,63px)}
 .hero .copy p{max-width:530px}
 .needs,.faq{padding:76px 0}
@@ -113,7 +113,7 @@ article:target{outline:2px solid #2059dc}
 @media(max-width:920px){
 .hero,.split,.faq{grid-template-columns:1fr;gap:28px}
 .needs,.faq,.split{max-width:620px;padding:44px 0}
-.hero img{aspect-ratio:1.28;object-position:50% 36%}
+
 .case>a{min-height:180px}
 .paths{margin-top:28px}
 .paths a{padding-top:16px}
@@ -123,11 +123,11 @@ article:target{outline:2px solid #2059dc}
 .hero{padding:34px 0}
 h1{font-size:clamp(33px,9vw,46px)}
 .hero .label{margin-bottom:14px;letter-spacing:.11em}
-.hero img{aspect-ratio:1.04}
+
 .options{gap:18px}
 }
 
-.hero img,.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .hero{grid-template-columns:1fr 1fr;gap:4%}
 .grid4,.gallery,.compare{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:38px}
 .grid4>div{border-top:1px solid #adc6ed;padding-top:20px}
@@ -156,6 +156,51 @@ dialog button{top:14px;bottom:auto;font-size:26px;line-height:24px;width:40px}
 @media(max-width:1060px){.grid4{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:920px){.hero,.compare,.gallery{grid-template-columns:1fr;gap:32px}.compare,.process,.works,#projetos{max-width:620px;padding:46px 0}.split img{max-width:415px;margin:auto}.hero figure{max-width:none}}
 @media(max-width:580px){.grid4{grid-template-columns:1fr;gap:20px}.grid4 p{margin-top:8px}.grid4 .label{float:left;margin:6px 14px 0 0}.grid4 h3{font-size:21px}.hero{gap:24px}}
+
+:root{--ink:#0a2545;--blue:#184fce;--teal:#006e68;--mint:#94f2db}
+body{color:var(--ink)}
+.opening{background:radial-gradient(ellipse 45% 95% at 0% 90%,#d4f4ee,transparent),radial-gradient(ellipse 52% 110% at 100% 18%,#d7e5ff,transparent),linear-gradient(170deg,#fff,#f1f6ff);border-bottom:1px solid #dbe8f6}
+header{border-color:#143f7826}
+.hero{display:block;max-width:960px;text-align:center;padding:clamp(66px,7vw,110px) 0}
+.hero h1{font-size:clamp(43px,6.05vw,88px);letter-spacing:-.06em}
+.hero em{display:block;color:var(--blue);line-height:1.09}
+.hero .copy p{max-width:650px;margin:26px auto 34px;text-wrap:pretty;color:#354e6b}
+.hero .actions{justify-content:center}
+.hero .label,.about .label,.process>.label,.works>.label{color:var(--teal)}
+.hero .label:before,.hero .label:after{content:"";display:inline-block;width:27px;height:1px;background:#26988f;vertical-align:middle;margin:0 13px}
+.btn{background:var(--blue)}
+.hero .btn,.about .btn{box-shadow:0 7px 20px #174bc326}
+.link,header a:last-child{color:#143e9a;border-color:#6488cd}
+.link:hover,header a:last-child:hover{color:var(--teal);border-color:currentColor}
+.needs .grid4>div{border-color:#9cb8ef}
+.grid4 .label{width:35px;height:35px;display:grid;place-items:center;border-radius:50%;background:#e6efff;color:#1546ac;letter-spacing:0}
+.process .grid4 .label{background:#d8f5ef;color:#005c57}
+.process .grid4>div{border-color:#93cec7}
+.dark{background:linear-gradient(113deg,#091e41,#103557)}
+.dark .label,footer a:hover{color:var(--mint)}
+.sample span:first-child{color:#53637c}
+.sample span:nth-of-type(2),.sample b{color:var(--teal)}
+.sample span{font-weight:700}
+.sample h3{color:#1647b6}
+.about{background:linear-gradient(116deg,#eff9f8,#f2f6ff)}
+.about .split img{width:100%;max-width:418px;height:auto;max-height:none;aspect-ratio:1122/1402;justify-self:center;border-radius:18px}
+.gallery>div:first-child .label{color:#80395a}
+.gallery>div:nth-child(2) .label{color:#14624c}
+article:last-child{color:white;background:linear-gradient(150deg,#123d83,#0a2545);border-color:#12376a}
+article:last-child p,article:last-child .price{color:#e1edff}
+article:last-child .price strong{color:white}
+article:last-child>.icon,.saving{color:var(--mint)}
+article:last-child .btn,.end .btn{background:var(--mint);color:#072f3c}
+article:last-child .btn:hover,.end .btn:hover{background:#c4fff0;color:var(--ink)}
+details[open] summary{color:var(--teal)}
+@media(max-width:580px){
+.hero{padding:48px 0 56px}
+.hero h1{font-size:clamp(34px,9.4vw,52px)}
+.hero .label:before,.hero .label:after{display:none}
+.hero .copy p{margin:21px auto 26px}
+.grid4 .label{margin:0 12px 6px 0;width:27px;height:27px}
+.grid4 p{clear:both}
+}
 </style>
 </head>
 <body>
@@ -187,7 +232,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <div class="actions"><a class="btn" href="https://wa.me/5538991247129" data-id="inicio"><svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Conversar sobre minha marca</a><a class="link" href="#portfolio">Conhecer projetos<svg class="icon" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a></div>
 </div>
 
-<figure><img src="/saude/orvella.webp" width="1152" height="864" alt="Site e papelaria da clínica fictícia Orvella" fetchpriority="high"><figcaption>Orvella Odontologia · Estudo conceitual</figcaption></figure></section></div>
+</section></div>
 <section class="wrap needs"><div class="label">No dia a dia do consultório</div><h2>O que seus pacientes ainda precisam perguntar?</h2>
 <div class="grid4"><div><div class="label">01</div><h3>“Você atende esse tipo de caso?”</h3><p>Você se especializou, mas sua apresentação ainda lista todos os serviços com o mesmo destaque. Quem busca sua especialidade precisa adivinhar se está no lugar certo.</p></div><div><div class="label">02</div><h3>“O que a consulta inclui?”</h3><p>Seu perfil mostra os cursos que você fez. Falta explicar como você conduz o primeiro encontro e o que o paciente leva dele.</p></div><div><div class="label">03</div><h3>“Você atende particular?”</h3><p>Você abriu horários próprios, mas quem pesquisa seu nome só encontra as clínicas onde você trabalha.</p></div><div><div class="label">04</div><h3>“Este perfil é seu mesmo?”</h3><p>O cartão que circula entre pacientes tem uma marca, o Instagram tem outra e o site ainda mostra seu endereço antigo.</p></div></div></section>
 <section class="dark"><div class="wrap compare"><div><div class="label">Antes e depois</div><h2>O que muda para quem busca uma consulta?</h2><p>Uma nutricionista passou a acompanhar corredores, mas ainda se apresentava como generalista. Veja como a mesma profissional poderia explicar seu novo foco. Exemplo fictício.</p></div><div class="sample"><span>Antes</span><p>Nutrição e qualidade de vida. Informações por direct.</p><span>Depois</span><h3>Nutrição para quem corre, dos primeiros 5 km à maratona.</h3><p>Na primeira consulta, vamos olhar seus horários de treino e planejar o que comer antes, durante e depois das corridas.</p><b>Consulta particular · Online ou em Niterói</b></div></div></section>
@@ -196,7 +241,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 <dialog aria-label="Detalhe do estudo conceitual"><button aria-label="Fechar imagem">×</button><img alt=""><p></p></dialog>
 <a class="link" href="#projetos">Ver serviços e valores ↓</a></section>
 <section class="about"><div class="wrap split">
-<img loading="lazy" src="/saude/leo.webp" width="900" height="1125" alt="Leo Azevedo trabalhando no MacBook"><div><div class="label">Quem cuida do seu projeto</div><h2>Oi, eu sou o Leo Azevedo.</h2><p>Sou designer e desenvolvedor. Trabalhei com fotografia e comunicação na Força Aérea Brasileira. Hoje atuo com design e marketing na área da saúde e também curso Nutrição.</p><p>Quando alguém indica você, o que essa pessoa costuma dizer sobre seu trabalho? Começo por aí. Quero entender o que seus pacientes já reconhecem, o que mudou na sua prática e quais atendimentos você quer priorizar.</p><p>Você fala direto comigo, da escolha do projeto à revisão final.</p><a class="btn" href="https://wa.me/5538991247129" data-id="sobre"><svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Conversar pelo WhatsApp</a></div>
+<img loading="lazy" src="/saude/leo-azevedo.webp" width="1122" height="1402" alt="Leo Azevedo, designer e desenvolvedor"><div><div class="label">Quem cuida do seu projeto</div><h2>Oi, eu sou o Leo Azevedo.</h2><p>Sou designer e desenvolvedor. Trabalhei com fotografia e comunicação na Força Aérea Brasileira. Hoje atuo com design e marketing na área da saúde e também curso Nutrição.</p><p>Quando alguém indica você, o que essa pessoa costuma dizer sobre seu trabalho? Começo por aí. Quero entender o que seus pacientes já reconhecem, o que mudou na sua prática e quais atendimentos você quer priorizar.</p><p>Você fala direto comigo, da escolha do projeto à revisão final.</p><a class="btn" href="https://wa.me/5538991247129" data-id="sobre"><svg class="icon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Conversar pelo WhatsApp</a></div>
 </div></section>
 
 <section class="wrap process"><div class="label">Como funciona</div><h2>Da primeira conversa à entrega</h2><div class="grid4"><div><div class="label">01</div><h3>Conversa</h3><p>Olhamos seu perfil, site e materiais para decidir o que vale preservar e o que ficou desatualizado.</p></div><div><div class="label">02</div><h3>Estratégia</h3><p>Definimos o que o paciente precisa entender e quais materiais fazem sentido.</p></div><div><div class="label">03</div><h3>Criação</h3><p>Apresento a direção visual e desenvolvo as peças ou o site com a sua aprovação.</p></div><div><div class="label">04</div><h3>Entrega</h3><p>Você recebe os arquivos ou o site publicado e orientações para usar o que criamos.</p></div></div></section><section class="wrap" id="projetos">
